@@ -4,7 +4,7 @@
 
 **The paper is now part of [One square of each size, and other tilings by different squares](https://github.com/Sinity/one-square-of-each-size/blob/main/paper/one-square-of-each-size.pdf)** ([Hexagon 2612.06070](https://hexagonmath.org/2612.06070)). Theorems 1 to 4 below are Theorems 5 to 8 there. The Lean proofs stay in this repository.
 
-The plane, the half-plane and the quarter-plane can be tiled with exactly one square of each side 1, 2, 3, … This project answers four further questions about tilings by squares with different integer sides. All four theorems of the paper are verified in Lean 4 with Mathlib.
+The plane, the half-plane and the quarter-plane can be tiled with exactly one square of each side 1, 2, 3, … This project answers four further questions about tilings by squares with different integer sides. All four theorems of the paper are verified in Lean 4 with Mathlib, with squares at integer positions. Only in Theorem 1 does the paper claim more: there an enlarged region with an end that is a half-strip cannot be tiled by different squares at any positions. The paper explains why integer positions are enough for this; that step is not in Lean.
 
 | Paper | Statement | Lean name |
 |---|---|---|
