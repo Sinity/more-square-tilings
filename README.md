@@ -1,0 +1,37 @@
+# More tilings by different squares
+
+[Paper (PDF)](paper/more-tilings.pdf) · [Statements: `Check.lean`](Check.lean) · [Proof](MoreTilings.lean)
+
+The plane, the half-plane and the quarter-plane can be tiled with exactly one square of each side 1, 2, 3, … This project answers four further questions about tilings by squares with different integer sides. All four theorems of the paper are verified in Lean 4 with Mathlib.
+
+| Paper | Statement | Lean name |
+|---|---|---|
+| Theorem 1 | An unbounded region with finitely many edges, scaled by any large integer, can be tiled with one square of each side 1, 2, 3, … if and only if no end of the region is a half-strip. | `theorem_D` |
+| Theorem 2 | Quarter-planes, and the plane, can be tiled so that the side *n* occurs exactly *f*(*n*) times, for every *f* with values 0, 1, 2, …, ∞ that has few zeros. | `theorem_M_quarter_planes`, `theorem_M_finitely_many`, `theorem_M_plane` |
+| Theorem 3 | Every closed surface glued from *k* squares of side *L* ≥ *C* *k*<sup>25/24</sup> can be tiled by different squares so that no line across a face and no glued edge consists of sides of tiles. | `theorem_S` |
+| Theorem 4 | For ε > 0 and all large *n*, every square of side *L* ≥ (1 + ε) *n*<sup>3/2</sup>/√3 can be tiled by different squares, among them the squares of sides 1, …, *n*. If *L* ≤ *n*<sup>1.51</sup>, at most 4000 *n*<sup>0.95</sup> other squares are needed. | `theorem_E` |
+
+[`Check.lean`](Check.lean) states them in inequalities between coordinates and prints the axioms (`propext`, `Classical.choice`, `Quot.sound`). The definitions for surfaces are in [`MoreTilings/SurfaceStatement.lean`](MoreTilings/SurfaceStatement.lean), a short file without proofs. [`MoreTilings.lean`](MoreTilings.lean) lists where each part is proved.
+
+## Checking it
+
+```sh
+lake exe cache get
+lake build          # prints the axiom report from Check.lean
+```
+
+Lean and Mathlib are pinned at 4.37.1. The project [One square of each size](https://github.com/Sinity/one-square-of-each-size) supplies the filling lemma; Lake downloads it. The build takes about 3 minutes and 2.2 GB of memory once Mathlib and that project are compiled; compiling that project takes a few more minutes. We built the project from a fresh clone on our own machine. Comparator and independent proof checkers other than Lean's own kernel have not been run yet.
+
+`python3 -I paper/figures.py` checks the grid block on the left of Figure 3 in exact arithmetic and draws the figure. To build the paper, run `pdflatex more-tilings.tex` twice in `paper/`.
+
+## Related projects
+
+- [One square of each size](https://github.com/Sinity/one-square-of-each-size): the quarter-plane and the half-plane.
+- [The small squares cannot stay together](https://github.com/Sinity/connected-squares): in a tiling of the plane by different squares, the squares 1, …, *n* cannot be connected for every *n* ≤ 25.
+- [Every triangle twice](https://github.com/Sinity/triangle-tilings): the plane tiled by equilateral triangles of sides 1, 2, 3, …
+
+## Contributions
+
+Sinity directed the project. Anthropic Claude agents found the arguments, wrote the programs, the Lean proof and the paper, and checked each other's work. No human mathematical review is claimed.
+
+The whole repository, including the paper, is licensed under Apache-2.0 (`LICENSE`). The paper is also available under CC BY 4.0 (`NOTICE`).
