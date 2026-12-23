@@ -1,6 +1,8 @@
 # More tilings by different squares
 
-[Paper (PDF)](paper/more-tilings.pdf) · [Statements: `Check.lean`](Check.lean) · [Proof](MoreTilings.lean) · [Hexagon 2612.06348](https://hexagonmath.org/2612.06348) · [Diderot](https://projectdiderot.com/papers/5ec80a52-314a-4ee4-a6f6-f8a201825d38)
+[Paper (PDF)](paper/more-tilings.pdf) · [Statements: `Check.lean`](Check.lean) · [Proof](MoreTilings.lean) · [Hexagon 2612.06348](https://hexagonmath.org/2612.06348) · [Diderot](https://projectdiderot.com/papers/0bcc324f-5978-43e7-9d20-3e0d552fe175)
+
+**The paper is now part of [One square of each size, and other tilings by different squares](https://github.com/Sinity/one-square-of-each-size/blob/main/paper/one-square-of-each-size.pdf)** ([Hexagon 2612.06070](https://hexagonmath.org/2612.06070)). Theorems 1 to 4 below are Theorems 5 to 8 there. The Lean proofs stay in this repository.
 
 The plane, the half-plane and the quarter-plane can be tiled with exactly one square of each side 1, 2, 3, … This project answers four further questions about tilings by squares with different integer sides. All four theorems of the paper are verified in Lean 4 with Mathlib.
 
