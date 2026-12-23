@@ -1,6 +1,6 @@
 # More tilings by different squares
 
-[Paper (PDF)](paper/more-tilings.pdf) · [Statements: `Check.lean`](Check.lean) · [Proof](MoreTilings.lean)
+[Paper (PDF)](paper/more-tilings.pdf) · [Statements: `Check.lean`](Check.lean) · [Proof](MoreTilings.lean) · [Hexagon 2612.06348](https://hexagonmath.org/2612.06348) · [Diderot](https://projectdiderot.com/papers/5ec80a52-314a-4ee4-a6f6-f8a201825d38)
 
 The plane, the half-plane and the quarter-plane can be tiled with exactly one square of each side 1, 2, 3, … This project answers four further questions about tilings by squares with different integer sides. All four theorems of the paper are verified in Lean 4 with Mathlib.
 
