@@ -20,7 +20,7 @@ lake exe cache get
 lake build          # prints the axiom report from Check.lean
 ```
 
-Lean and Mathlib are pinned at 4.37.1. The project [One square of each size](https://github.com/Sinity/one-square-of-each-size) supplies the filling lemma; Lake downloads it. The build takes about 3 minutes and 2.2 GB of memory once Mathlib and that project are compiled; compiling that project takes a few more minutes. We built the project from a fresh clone on our own machine. Comparator and independent proof checkers other than Lean's own kernel have not been run yet.
+Lean and Mathlib are pinned at 4.37.1. The project [One square of each size](https://github.com/Sinity/one-square-of-each-size) supplies the filling lemma; Lake downloads it. The build, including that project, takes about 3 minutes and 2.2 GB of memory after Mathlib is available. We built the project from a fresh clone on our own machine. Comparator and independent proof checkers other than Lean's own kernel have not been run yet.
 
 `python3 -I paper/figures.py` checks the grid block on the left of Figure 3 in exact arithmetic and draws the figure. To build the paper, run `pdflatex more-tilings.tex` twice in `paper/`.
 
