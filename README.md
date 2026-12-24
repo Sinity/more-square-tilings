@@ -1,5 +1,7 @@
 # More tilings by different squares
 
+**This repository has moved to [tilings](https://github.com/Sinity/tilings), folder [`papers/earlier/more-tilings`](https://github.com/Sinity/tilings/tree/main/papers/earlier/more-tilings), with its history.** New versions of the paper and of the Lean proofs appear only there. This repository stays readable but is no longer maintained.
+
 [Paper (PDF)](paper/more-tilings.pdf) · [Statements: `Check.lean`](Check.lean) · [Proof](MoreTilings.lean) · [Hexagon 2612.06348](https://hexagonmath.org/2612.06348) · [Diderot](https://projectdiderot.com/papers/0bcc324f-5978-43e7-9d20-3e0d552fe175)
 
 **The paper is now part of [One square of each size, and other tilings by different squares](https://github.com/Sinity/one-square-of-each-size/blob/main/paper/one-square-of-each-size.pdf)** ([Hexagon 2612.06070](https://hexagonmath.org/2612.06070)). Theorems 1 to 4 below are Theorems 5 to 8 there. The Lean proofs stay in this repository.
@@ -29,7 +31,7 @@ Lean and Mathlib are pinned at 4.37.1. The project [One square of each size](htt
 ## Related projects
 
 - [One square of each size](https://github.com/Sinity/one-square-of-each-size): one square of each side 1, 2, 3, … tiles a quarter-plane and a half-plane.
-- [The small squares cannot stay together](https://github.com/Sinity/connected-squares): in no tiling of the plane by different squares are the squares 1, …, *n* connected for all *n* ≤ 25 at once.
+- [The small squares cannot stay together](https://github.com/Sinity/connected-squares): in no tiling of the plane by different squares are the squares 1, …, *n* connected for all *n* ≤ 19 at once; for all *n* ≤ 18 there is one.
 - [Every triangle twice](https://github.com/Sinity/triangle-tilings): the plane tiled by equilateral triangles of sides 1, 2, 3, …, each side exactly twice.
 - [Consecutive squares in disjoint rectangles](https://github.com/Sinity/consecutive-squares): for every large *n* the squares 1, …, *n* can be split into at least two groups, each of at least two squares that tile a rectangle.
 - [Odd tiles in a perfect squared square](https://github.com/Sinity/odd-tiles): if the sides have gcd 1, at least eight tiles are odd, and at least nine if the side of the square is odd.
